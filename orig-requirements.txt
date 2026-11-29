@@ -2,9 +2,8 @@ Flask
 Flask-Login
 gevent
 gunicorn
-libpass
 marshmallow==3.26.2
-# passlib
+passlib
 peewee
 psycopg2
 python-decouple
